@@ -1,0 +1,67 @@
+[ {
+  "id" : "open",
+  "at" : 0.4,
+  "text" : "This is Mattighofen, a small town in Austria, three hundred years ago. Michael Wening engraved it in 1721.",
+  "seconds" : 8.8
+}, {
+  "id" : "valley",
+  "at" : 9.5,
+  "text" : "Now his houses and his pond lie in the real valley. The church and the castle behind them are measured by laser, so they have the shape of today.",
+  "seconds" : 9.6
+}, {
+  "id" : "map",
+  "at" : 22,
+  "text" : "A hundred years later, the emperor wants a new tax. So his surveyors measure every field and every house.",
+  "seconds" : 7.5
+}, {
+  "id" : "colors",
+  "at" : 31.5,
+  "text" : "Red houses are built of stone, and yellow ones of wood. How high they were, we can only guess.",
+  "seconds" : 6.4
+}, {
+  "id" : "growing",
+  "at" : 40,
+  "text" : "Now the houses of today arrive. First come those that stand where the old map already has a house. The order of the others is a guess.",
+  "seconds" : 8.9
+}, {
+  "id" : "today",
+  "at" : 58.2,
+  "text" : "And this is Mattighofen today, with its neighbor Schalchen. More than four thousand buildings. Click on one, and see what it can tell you.",
+  "seconds" : 9.0
+}, {
+  "id" : "church",
+  "text" : "The parish church. A document names a church here in 1379. Parts of the choir and the tower are still Gothic. But Wening never saw this nave: it was built more than fifty years after his picture.",
+  "seconds" : 14.5
+}, {
+  "id" : "priory",
+  "text" : "The priory. In 1438, the last of the Kuchler family and his wife founded a house for eight priests here. Below it lies a Gothic vault, and nobody knows for sure what it was for.",
+  "seconds" : 12.8
+}, {
+  "id" : "castle",
+  "text" : "The castle. In 1551, Count Joachim of Ortenburg gave it four corner towers, and a brewery. Wening still drew the towers. In 1799 they were taken down, and the moat was filled. Since 2013, the castle has been the town hall.",
+  "seconds" : 18.1
+}, {
+  "id" : "court",
+  "text" : "The old pharmacy. The first pharmacy of the town opened here around 1750. In 1827, a fire destroyed the house. In 1868, the district court moved in.",
+  "seconds" : 13.2
+}, {
+  "id" : "guenzhofer",
+  "text" : "The Günzhofer house. Its oldest parts are about four hundred years old. And it hides a treasure: a Renaissance courtyard with arcades.",
+  "seconds" : 9.1
+}, {
+  "id" : "inn",
+  "text" : "The Hofwirt, an old inn. The lower floors were built in the sixteenth century, and the upper floors in the eighteenth. On the old map it is number twenty-one, and it still has that number today.",
+  "seconds" : 12.7
+}, {
+  "id" : "pewter",
+  "text" : "The pewterer’s house, the oldest that is left on the town square. Pewter was cast here until the twentieth century. Today, the town guard meets here.",
+  "seconds" : 9.9
+}, {
+  "id" : "school",
+  "text" : "The old school. It opened in November 1906, in a place where the old map shows only fields.",
+  "seconds" : 7.0
+}, {
+  "id" : "villa",
+  "text" : "Villa Vogl. A leather maker, Ludwig Vogl, had it built in 1905. The town bought it in 1985, and now it is a music school.",
+  "seconds" : 10.6
+} ]

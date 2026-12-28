@@ -1,0 +1,51 @@
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { --ink: #fff; --quiet: #ffffffd0; --box: #14202ab0; --edge: #ffffff40; height: 100vh; overflow: hidden; background: #e8dfc8; color: var(--ink); font: 16px/1.45 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; }
+body.paper { --ink: #2b2219; --quiet: #2b2219d0; --box: #f3ebd8d8; --edge: #2b221955; }
+#picture { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); cursor: grab; touch-action: none; }
+#picture:active { cursor: grabbing; }
+header { position: fixed; left: 32px; top: 20px; pointer-events: none; text-shadow: 0 1px 10px var(--shade, transparent); }
+body:not(.paper) { --shade: #0009; }
+h1 { font-size: 22px; font-weight: 600; letter-spacing: .02em; }
+#year { font-size: 52px; line-height: 1.05; }
+#corner { position: fixed; right: 32px; top: 26px; font-size: 14px; color: var(--quiet); text-shadow: 0 1px 8px var(--shade, transparent); text-align: right; }
+footer { position: fixed; left: 32px; right: 32px; bottom: 20px; display: grid; gap: 10px; pointer-events: none; }
+footer > * { pointer-events: auto; }
+#words { justify-self: start; max-width: 660px; padding: 10px 16px; border-radius: 8px; background: var(--box); }
+#caption { font-size: 18px; }
+#legend { display: flex; gap: 18px; padding: 0; list-style: none; font-size: 15px; margin-top: 4px; }
+#legend li { opacity: .5; transition: opacity .6s; }
+#legend li::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 7px; border: 1.5px solid currentColor; border-radius: 50%; }
+#legend li.on { opacity: 1; }
+#legend li.on::before { background: #c8452d; border-color: #c8452d; }
+#line { display: flex; align-items: center; gap: 14px; text-shadow: 0 1px 8px var(--shade, transparent); }
+input { flex: 1; accent-color: #c8452d; height: 24px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+button { padding: 8px 14px; border: 1px solid var(--edge); border-radius: 8px; background: var(--box); color: inherit; font: inherit; font-size: 15px; cursor: pointer; }
+button:hover { border-color: currentColor; }
+button:focus-visible, input:focus-visible { outline: 2px solid #c8452d; outline-offset: 2px; }
+#play { background: #b23a24; border-color: #b23a24; color: #fff; text-shadow: none; }
+#voice { margin-left: auto; }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; background: #e8dfc8; color: #2b2219; font-size: 22px; }
+#pins button { position: fixed; left: 0; top: 0; width: 0; height: 0; padding: 0; border: 0; background: none; }
+#pins button::before { content: ""; position: absolute; left: -8px; top: -8px; width: 16px; height: 16px; border: 2.5px solid #fff; border-radius: 50%; background: #b23a24; box-shadow: 0 1px 6px #0009; }
+#pins button.on::before { background: #fff; border-color: #b23a24; }
+#pins button::after { content: ""; position: absolute; left: -16px; top: -16px; width: 32px; height: 32px; }
+#pins span { position: absolute; left: 14px; top: -15px; padding: 2px 9px; border-radius: 6px; background: #14202ae0; color: #fff; white-space: nowrap; opacity: 0; pointer-events: none; }
+#pins button:hover, #pins button:focus-visible { z-index: 2; }
+#pins button:hover span, #pins button:focus-visible span { opacity: 1; }
+#house { position: fixed; right: 32px; top: 100px; width: 350px; max-height: calc(100vh - 230px); overflow-y: auto; padding: 18px 20px; border-radius: 10px; background: #f6efdff5; color: #2b2219; box-shadow: 0 6px 30px #0005; }
+#house h2 { margin-right: 28px; font-size: 21px; line-height: 1.25; }
+#house dt { margin-top: 10px; color: #9a2f1c; }
+#where, #then { margin-top: 6px; }
+#house .small { margin: 10px 0 0; }
+#house a { color: #9a2f1c; }
+#shut { position: absolute; right: 10px; top: 10px; width: 32px; height: 32px; padding: 0; border: 0; background: none; font-size: 22px; line-height: 1; }
+dialog { margin: auto; max-width: 620px; padding: 26px 30px; border: 1px solid #2b221955; border-radius: 10px; background: #f6efdf; color: #2b2219; }
+dialog::backdrop { background: #0006; }
+dt { margin-top: 14px; font-weight: 700; }
+dd { margin: 0; }
+.small { margin: 18px 0; font-size: 14px; }
+dialog a { color: #9a2f1c; }
+dialog button { background: transparent; }
+@media (max-width: 700px) { footer, header { left: 16px; right: 16px; } #corner { display: none; } #house { left: 16px; right: 16px; top: 84px; width: auto; max-height: 40vh; } #caption { font-size: 16px; } #year { font-size: 40px; } #voice { margin-left: 0; } }

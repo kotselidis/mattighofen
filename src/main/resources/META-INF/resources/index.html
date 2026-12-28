@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mattighofen since 1721</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="paper">
+<canvas id="picture" width="1600" height="896" aria-label="The valley of Mattighofen"></canvas>
+<div id="pins"></div>
+<header>
+  <h1>Mattighofen</h1>
+  <p id="year">1721</p>
+</header>
+<div id="corner"><p id="gpu"></p><p>Drag to turn, scroll to come closer</p><p>Click a house to read about it</p></div>
+<aside id="house" hidden aria-live="polite">
+  <button id="shut" aria-label="Close">×</button>
+  <h2 id="who"></h2>
+  <p id="where"></p>
+  <p id="then"></p>
+  <dl id="lines"></dl>
+  <p id="source" class="small"></p>
+</aside>
+<footer>
+  <div id="words">
+    <p id="caption" aria-live="polite"></p>
+    <ul id="legend">
+      <li id="drawn">Drawn in 1721</li>
+      <li id="mapped">Mapped 1824–1830</li>
+      <li id="measured">Measured</li>
+      <li id="guess">A guess</li>
+    </ul>
+  </div>
+  <label id="line"><span>1721</span><input id="at" type="range" min="0" max="66" step="0.05" value="0" aria-label="Time"><span>Today</span></label>
+  <nav>
+    <button id="play">Start the journey</button>
+    <button data-at="34">The 1820s</button>
+    <button data-go="wening">Where Wening stood</button>
+    <button data-go="square">The town square</button>
+    <button data-go="above">From above</button>
+    <button id="voice" aria-pressed="true">Voice on</button>
+    <button id="about">What is real?</button>
+  </nav>
+</footer>
+<dialog id="more">
+  <h2>What is real?</h2>
+  <dl>
+    <dt>Drawn in 1721</dt>
+    <dd>The engraving by Michael Wening. We put it into the valley from the place where he probably stood, on the meadows about 600 m south-west of the church. Eight places in his picture fit the map of the 1820s from there, such as the four corners of the pond in front of the town. A ninth, the north end of the square, does not. The compass that he drew points about 25 degrees away from our result. He drew the houses about twice as high as they can have been, so we press them together. How high he stood is our estimate.</dd>
+    <dt>Mapped 1824–1830</dt>
+    <dd>The first exact map of the town, made for a new tax on land. Red houses are built of stone, yellow ones of wood. A program finds them by their color: it sees most of them, but misses some small and pale ones. The map lies where its publisher put it, and can be some meters off.</dd>
+    <dt>Measured</dt>
+    <dd>The ground, the houses and the trees, by laser from a plane, one height for each square meter. The colors are an aerial photo. The church and the castle are there from the start, but in the shape that they have today, and so is the ground.</dd>
+    <dt>The houses</dt>
+    <dd>Click any house: its height is measured, its address comes from OpenStreetMap. Nine buildings tell more. We wrote that in our own words from the German Wikipedia, which can have mistakes.</dd>
+    <dt>A guess</dt>
+    <dd>The height of the houses in the 1820s: the map only shows their outlines. And the order in which today's houses appear. 120 of them stand where the old map already has a house, so they come first, but they can be newer houses in the same place. We do not know when the others were built, so they grow from the town square outwards.</dd>
+  </dl>
+  <p class="small">The narrator is a synthetic voice: <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener">Kokoro</a>, made in Java with <a href="https://github.com/qxoticai/qxotic" target="_blank" rel="noopener">jinfer</a>.</p>
+  <p class="small">Heights and aerial photo: <a href="https://www.bev.gv.at" target="_blank" rel="noopener">BEV</a>, CC BY 4.0, changed. Map of the 1820s (Urmappe): Land Oberösterreich, <a href="https://data.ooe.gv.at" target="_blank" rel="noopener">data.ooe.gv.at</a>, CC BY 4.0, changed. Outlines of the houses: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. History of the nine buildings: <a href="https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen" target="_blank" rel="noopener">Wikipedia authors</a>, CC BY-SA 4.0. Engraving: <a href="https://commons.wikimedia.org/wiki/File:Wening_B038b_Mattighofen,_Markt.jpg" target="_blank" rel="noopener">Michael Wening</a>, public domain.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<p id="loading">Unrolling the old sheet</p>
+<script src="app.js"></script>
+</body>
+</html>

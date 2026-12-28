@@ -1,0 +1,226 @@
+[
+ {
+  "key": "church",
+  "name": "The parish church",
+  "address": "Stadtplatz 2",
+  "number": 4,
+  "x": -50,
+  "y": 119,
+  "since": 0.35,
+  "link": "https://de.wikipedia.org/wiki/Pfarrkirche_Mattighofen",
+  "lines": [
+   {
+    "when": "1379",
+    "what": "A document names a church here for the first time."
+   },
+   {
+    "when": "1649",
+    "what": "From now on, the Gothic church is turned Baroque, step by step."
+   },
+   {
+    "when": "1774–1779",
+    "what": "Franz Anton Kirchgrabner from Munich builds a new nave. Wening never saw it: parts of the choir and the tower are older."
+   },
+   {
+    "when": "1949",
+    "what": "New bells come from Vienna. The old ones were lost in the two world wars."
+   }
+  ]
+ },
+ {
+  "key": "priory",
+  "name": "The priory",
+  "address": "Römerstraße 12",
+  "number": 0,
+  "x": -88,
+  "y": 135,
+  "since": 0.35,
+  "link": "https://de.wikipedia.org/wiki/Kollegiatstift_Mattighofen",
+  "lines": [
+   {
+    "when": "1438",
+    "what": "Hans Kuchler, the last of his family, and his wife Katharina von Kraig found a house for eight priests."
+   },
+   {
+    "when": "1685",
+    "what": "It gets a provost."
+   },
+   {
+    "when": "1739–1741",
+    "what": "The court architect Johann Baptist Gunetzrhainer rebuilds it."
+   },
+   {
+    "when": "Today",
+    "what": "It is the parish house. Below it lies a Gothic vault that nobody can explain for sure."
+   }
+  ]
+ },
+ {
+  "key": "castle",
+  "name": "The castle",
+  "address": "Stadtplatz 1",
+  "number": 27,
+  "x": 25,
+  "y": 44,
+  "since": 0.35,
+  "link": "https://de.wikipedia.org/wiki/Schloss_Mattighofen",
+  "lines": [
+   {
+    "when": "788",
+    "what": "The place is named for the first time, as Matagao."
+   },
+   {
+    "when": "1551",
+    "what": "Count Joachim of Ortenburg makes it a Renaissance castle with four corner towers. It also gets a brewery."
+   },
+   {
+    "when": "1721",
+    "what": "Wening still draws the towers."
+   },
+   {
+    "when": "1799",
+    "what": "The towers, the moat and the drawbridge go. The castle gets the shape it has today."
+   },
+   {
+    "when": "1868",
+    "what": "It becomes a hunting lodge of the emperor."
+   },
+   {
+    "when": "2007",
+    "what": "The town buys it. It has been the town hall since 2013."
+   }
+  ]
+ },
+ {
+  "key": "court",
+  "name": "The old pharmacy",
+  "address": "Stadtplatz 13",
+  "number": 33,
+  "x": 13,
+  "y": -52,
+  "since": 0.95,
+  "link": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen",
+  "lines": [
+   {
+    "when": "About 1750",
+    "what": "The first pharmacy opens here."
+   },
+   {
+    "when": "1827",
+    "what": "A fire destroys the house."
+   },
+   {
+    "when": "1868",
+    "what": "The district court moves in."
+   }
+  ]
+ },
+ {
+  "key": "guenzhofer",
+  "name": "The Günzhofer house",
+  "address": "Stadtplatz 15",
+  "number": 46,
+  "x": 24,
+  "y": -77,
+  "since": 0.95,
+  "link": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen",
+  "lines": [
+   {
+    "when": "16th or 17th century",
+    "what": "The oldest parts are built. Behind the front is a Renaissance courtyard with arcades."
+   },
+   {
+    "when": "Later",
+    "what": "It gets its large roof with a bend, between late Baroque and Biedermeier."
+   }
+  ]
+ },
+ {
+  "key": "inn",
+  "name": "The Hofwirt inn",
+  "address": "Stadtplatz 18",
+  "number": 21,
+  "x": -22,
+  "y": -65,
+  "since": 0.95,
+  "link": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen",
+  "lines": [
+   {
+    "when": "16th century",
+    "what": "The lower floors are built."
+   },
+   {
+    "when": "18th century",
+    "what": "The upper floors and the gable follow."
+   }
+  ]
+ },
+ {
+  "key": "pewter",
+  "name": "The pewterer’s house",
+  "address": "Stadtplatz 8a",
+  "number": 0,
+  "x": -56,
+  "y": -14,
+  "since": 0.95,
+  "link": "https://de.wikipedia.org/wiki/Mattighofen",
+  "lines": [
+   {
+    "when": "Before",
+    "what": "It is the oldest house that is left on the town square. Pewter was cast here until the 20th century."
+   },
+   {
+    "when": "Today",
+    "what": "The town guard, the Bürgergarde, meets here."
+   }
+  ]
+ },
+ {
+  "key": "school",
+  "name": "The old school",
+  "address": "Salzburgerstraße 6",
+  "number": 0,
+  "x": 110,
+  "y": -454,
+  "since": 1.55,
+  "link": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen",
+  "lines": [
+   {
+    "when": "1904",
+    "what": "Building begins, on a field outside the old town."
+   },
+   {
+    "when": "1906",
+    "what": "The school opens on 3 November."
+   },
+   {
+    "when": "1955",
+    "what": "A hall is added."
+   },
+   {
+    "when": "2015",
+    "what": "The later parts are taken down again."
+   }
+  ]
+ },
+ {
+  "key": "villa",
+  "name": "Villa Vogl",
+  "address": "Salzburgerstraße 8",
+  "number": 0,
+  "x": 132,
+  "y": -517,
+  "since": 1.55,
+  "link": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Mattighofen",
+  "lines": [
+   {
+    "when": "1905",
+    "what": "The leather maker Ludwig Vogl has it built. The architect is Max Pommer."
+   },
+   {
+    "when": "1985",
+    "what": "The town buys the villa and turns it into a music school."
+   }
+  ]
+ }
+]
